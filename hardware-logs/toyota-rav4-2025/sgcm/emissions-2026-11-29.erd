@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="1.00">
+  <Statuses>
+    <MonitorStatusInfo>
+      <EcuId>7E0</EcuId>
+      <EcuName>ECM-EngineControl</EcuName>
+      <MILOn>False</MILOn>
+      <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+      <Status>
+        <RawByte1>7</RawByte1>
+        <RawByte2>229</RawByte2>
+        <RawByte3>0</RawByte3>
+      </Status>
+    </MonitorStatusInfo>
+    <MonitorStatusInfo>
+      <EcuId>7E2</EcuId>
+      <EcuName>SGCM-Start/GenCtrl</EcuName>
+      <MILOn>False</MILOn>
+      <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+      <Status>
+        <RawByte1>4</RawByte1>
+        <RawByte2>0</RawByte2>
+        <RawByte3>0</RawByte3>
+      </Status>
+    </MonitorStatusInfo>
+    <MonitorStatusInfo>
+      <EcuId>7E1</EcuId>
+      <EcuName>TCM-TransmisCtrl</EcuName>
+      <MILOn>False</MILOn>
+      <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+      <Status>
+        <RawByte1>4</RawByte1>
+        <RawByte2>0</RawByte2>
+        <RawByte3>0</RawByte3>
+      </Status>
+    </MonitorStatusInfo>
+  </Statuses>
+</doc>

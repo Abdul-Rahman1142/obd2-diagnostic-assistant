@@ -1,0 +1,924 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="2.0">
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="0D" />
+      <Time>5251002161014785577</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>28</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="10" />
+      <Time>5251002161015146667</Time>
+      <ValueMetric>1.85</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>28</NumberOfSamples>
+      <TotalSum>52</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1.81</Min>
+      <Max>1.96</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="44" />
+      <Time>5251002161015528124</Time>
+      <ValueMetric>1.0000035</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>28</NumberOfSamples>
+      <TotalSum>28.000098</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1.0000035</Min>
+      <Max>1.0000035</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="03" />
+      <Time>5251002161015956304</Time>
+      <ValueMetric>2</ValueMetric>
+      <ValueDescription>Closed-loop, using oxygen sensor feedback for fuel control</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>54</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>2</Min>
+      <Max>2</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="03.1" />
+      <Time>5251002161015956304</Time>
+      <ValueMetric>0</ValueMetric>
+      <ValueDescription>Unknown</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="04" />
+      <Time>5251002161016348956</Time>
+      <ValueMetric>14.1176470588235</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>385.490196078431</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>14.1176470588235</Min>
+      <Max>14.5098039215686</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="05" />
+      <Time>5251002160904784668</Time>
+      <ValueMetric>91</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>91</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>91</Min>
+      <Max>91</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="06" />
+      <Time>5251002161016748704</Time>
+      <ValueMetric>-3.125</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>-75.78125</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>-3.90625</Min>
+      <Max>-2.34375</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="07" />
+      <Time>5251002161017109936</Time>
+      <ValueMetric>2.34375</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>63.28125</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>2.34375</Min>
+      <Max>2.34375</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="0C" />
+      <Time>5251002161017491409</Time>
+      <ValueMetric>655.25</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>17563.25</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>642.75</Min>
+      <Max>658.5</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="0E" />
+      <Time>5251002161017865298</Time>
+      <ValueMetric>6</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>204</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>6</Min>
+      <Max>8.5</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="0F" />
+      <Time>5251002160972670378</Time>
+      <ValueMetric>32</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>6</NumberOfSamples>
+      <TotalSum>192</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>32</Min>
+      <Max>32</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="11" />
+      <Time>5251002161018243179</Time>
+      <ValueMetric>14.9019607843137</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>402.35294117647</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>14.9019607843137</Min>
+      <Max>14.9019607843137</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="13" />
+      <Time>5251002160907720809</Time>
+      <ValueMetric>3</ValueMetric>
+      <ValueDescription>Bank 1: Sensor 1, Sensor 2, Bank 2: None</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>3</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>3</Min>
+      <Max>3</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="1C" />
+      <Time>5251002160908222378</Time>
+      <ValueMetric>1</ValueMetric>
+      <ValueDescription>OBD II (California ARB)</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>1</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1</Min>
+      <Max>1</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="1F" />
+      <Time>5251002160908671116</Time>
+      <ValueMetric>69</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>2</NumberOfSamples>
+      <TotalSum>123</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>54</Min>
+      <Max>69</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="21" />
+      <Time>5251002160909057206</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="2E" />
+      <Time>5251002161018663283</Time>
+      <ValueMetric>9.01960784313725</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>214.901960784314</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>3.52941176470588</Min>
+      <Max>9.01960784313725</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="2F" />
+      <Time>5251002160909946793</Time>
+      <ValueMetric>85.0980392156863</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>2</NumberOfSamples>
+      <TotalSum>169.411764705882</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>84.3137254901961</Min>
+      <Max>85.0980392156863</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="30" />
+      <Time>5251002160910441046</Time>
+      <ValueMetric>255</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>255</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>255</Min>
+      <Max>255</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="31" />
+      <Time>5251002160910846117</Time>
+      <ValueMetric>28404</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>28404</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>28404</Min>
+      <Max>28404</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="33" />
+      <Time>5251002161019061863</Time>
+      <ValueMetric>101</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>2727</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>101</Min>
+      <Max>101</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="3C" />
+      <Time>5251002161019450473</Time>
+      <ValueMetric>131.5</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>3078.6</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>96.4</Min>
+      <Max>131.5</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="3E" />
+      <Time>5251002161019914083</Time>
+      <ValueMetric>72.7</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>1830.1</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>64</Min>
+      <Max>72.7</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="42" />
+      <Time>5251002160912539721</Time>
+      <ValueMetric>14.096</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>2</NumberOfSamples>
+      <TotalSum>28.187</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>14.091</Min>
+      <Max>14.096</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="43" />
+      <Time>5251002161020275692</Time>
+      <ValueMetric>12.5490196078431</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>333.725490196078</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>12.156862745098</Min>
+      <Max>12.5490196078431</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="45" />
+      <Time>5251002161020631489</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="46" />
+      <Time>5251002160975978117</Time>
+      <ValueMetric>32</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>6</NumberOfSamples>
+      <TotalSum>192</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>32</Min>
+      <Max>32</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="47" />
+      <Time>5251002161021012858</Time>
+      <ValueMetric>46.2745098039216</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>1249.41176470588</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>46.2745098039216</Min>
+      <Max>46.2745098039216</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="49" />
+      <Time>5251002161021466878</Time>
+      <ValueMetric>15.6862745098039</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>423.529411764706</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>15.6862745098039</Min>
+      <Max>15.6862745098039</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="4A" />
+      <Time>5251002161021833349</Time>
+      <ValueMetric>31.7647058823529</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>857.647058823529</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>31.7647058823529</Min>
+      <Max>31.7647058823529</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="4C" />
+      <Time>5251002161022190041</Time>
+      <ValueMetric>14.9019607843137</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>402.35294117647</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>14.9019607843137</Min>
+      <Max>14.9019607843137</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="4D" />
+      <Time>5251002160915741532</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="4E" />
+      <Time>5251002160916131570</Time>
+      <ValueMetric>35640</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>35640</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>35640</Min>
+      <Max>35640</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="51" />
+      <Time>5251002160916522429</Time>
+      <ValueMetric>1</ValueMetric>
+      <ValueDescription>Gasoline/petrol</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>1</NumberOfSamples>
+      <TotalSum>1</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1</Min>
+      <Max>1</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="53" />
+      <Time>5251002161022674109</Time>
+      <ValueMetric>101615</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>2743395</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>101505</Min>
+      <Max>101680</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="55" />
+      <Time>5251002161023064466</Time>
+      <ValueMetric>-1.5625</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>-42.1875</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>-1.5625</Min>
+      <Max>-1.5625</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="56" />
+      <Time>5251002161023469587</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="5C" />
+      <Time>5251002160918134474</Time>
+      <ValueMetric>82</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>2</NumberOfSamples>
+      <TotalSum>164</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>82</Min>
+      <Max>82</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="62" />
+      <Time>5251002161023924637</Time>
+      <ValueMetric>3</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>91</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>3</Min>
+      <Max>4</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="63" />
+      <Time>5251002161024304234</Time>
+      <ValueMetric>288</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>7776</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>288</Min>
+      <Max>288</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="65" />
+      <Time>5251002161024692455</Time>
+      <ValueMetric>2</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>54</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>2</Min>
+      <Max>2</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="65.2" />
+      <Time>5251002161024692455</Time>
+      <ValueMetric>0</ValueMetric>
+      <ValueDescription>Auto Trans in Park/Neutral</ValueDescription>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="69" />
+      <Time>5251002161025195078</Time>
+      <ValueMetric>1</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>27</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1</Min>
+      <Max>1</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="69.1" />
+      <Time>5251002161025195078</Time>
+      <ValueMetric>0</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0</Min>
+      <Max>0</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="6D" />
+      <Time>5251002161025653711</Time>
+      <ValueMetric>27</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>729</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>27</Min>
+      <Max>27</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="6D.1" />
+      <Time>5251002161025653711</Time>
+      <ValueMetric>2390</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>64530</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>2390</Min>
+      <Max>2390</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="6D.2" />
+      <Time>5251002161025653711</Time>
+      <ValueMetric>22920</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>614140</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>22540</Min>
+      <Max>22920</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="6D.4" />
+      <Time>5251002161025653711</Time>
+      <ValueMetric>400</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>10800</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>400</Min>
+      <Max>400</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="6D.5" />
+      <Time>5251002161025653711</Time>
+      <ValueMetric>410</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>10930</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>380</Min>
+      <Max>420</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="87" />
+      <Time>5251002161026014037</Time>
+      <ValueMetric>1</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>27</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1</Min>
+      <Max>1</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="87.1" />
+      <Time>5251002161026014037</Time>
+      <ValueMetric>26.96875</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>726.96875</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>26.3125</Min>
+      <Max>27.6875</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="8E" />
+      <Time>5251002161026414812</Time>
+      <ValueMetric>4</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>108</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>4</Min>
+      <Max>4</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="9D" />
+      <Time>5251002161026786035</Time>
+      <ValueMetric>0.14</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>3.78</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0.14</Min>
+      <Max>0.14</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="9D.1" />
+      <Time>5251002161026786035</Time>
+      <ValueMetric>0.14</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>3.78</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0.14</Min>
+      <Max>0.14</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="9E" />
+      <Time>5251002161027156850</Time>
+      <ValueMetric>1.944446</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>52.4444864</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1.8888904</Min>
+      <Max>2.0555572</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="A6" />
+      <Time>5251002160922308607</Time>
+      <ValueMetric>28938.9</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>2</NumberOfSamples>
+      <TotalSum>57877.8</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>28938.9</Min>
+      <Max>28938.9</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="34" />
+      <Time>5251002161027521154</Time>
+      <ValueMetric>1.0090315</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>27.1680885</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>1.000644</Min>
+      <Max>1.009428</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="34.1" />
+      <Time>5251002161027521154</Time>
+      <ValueMetric>0.01953125</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>0.3671875</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0.00390625</Min>
+      <Max>0.01953125</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="35" />
+      <Time>5251002161027897214</Time>
+      <ValueMetric>0.999119</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>26.974993</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>0.998997</Min>
+      <Max>0.99918</Max>
+    </MinMax>
+  </Row>
+  <Row type="PIDDataGridRow">
+    <PIDResponse>
+      <PID pt="1" uid="35.1" />
+      <Time>5251002161027897214</Time>
+      <ValueMetric>-0.015625</ValueMetric>
+    </PIDResponse>
+    <Mean>
+      <NumberOfSamples>27</NumberOfSamples>
+      <TotalSum>-0.45703125</TotalSum>
+    </Mean>
+    <MinMax>
+      <Min>-0.01953125</Min>
+      <Max>-0.015625</Max>
+    </MinMax>
+  </Row>
+</doc>

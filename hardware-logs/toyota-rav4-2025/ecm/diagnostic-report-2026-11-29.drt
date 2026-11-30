@@ -1,0 +1,1609 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="1.00">
+  <CreatedDate>11/29/2026 23:05:44</CreatedDate>
+  <VehicleIdentifier>
+    <Vin>2T3C1RFV3SC360624</Vin>
+    <Fingerprint>L/yk46e4xKlj19wT/xwmvT7Hn1c=</Fingerprint>
+    <PidFingerprint>ndeJgwhl+O4kZHyoZVrP1zICBEM=</PidFingerprint>
+    <LegacyFingerprint isVin="True">2T3C1RFV3SC360624</LegacyFingerprint>
+  </VehicleIdentifier>
+  <MonitorStatus>
+    <Statuses>
+      <MonitorStatusInfo>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <MILOn>False</MILOn>
+        <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+        <Status>
+          <RawByte1>7</RawByte1>
+          <RawByte2>229</RawByte2>
+          <RawByte3>0</RawByte3>
+        </Status>
+      </MonitorStatusInfo>
+      <MonitorStatusInfo>
+        <EcuId>7E1</EcuId>
+        <EcuName>TCM-TransmisCtrl</EcuName>
+        <MILOn>False</MILOn>
+        <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+        <Status>
+          <RawByte1>4</RawByte1>
+          <RawByte2>0</RawByte2>
+          <RawByte3>0</RawByte3>
+        </Status>
+      </MonitorStatusInfo>
+      <MonitorStatusInfo>
+        <EcuId>7E2</EcuId>
+        <EcuName>SGCM-Start/GenCtrl</EcuName>
+        <MILOn>False</MILOn>
+        <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+        <Status>
+          <RawByte1>4</RawByte1>
+          <RawByte2>0</RawByte2>
+          <RawByte3>0</RawByte3>
+        </Status>
+      </MonitorStatusInfo>
+    </Statuses>
+  </MonitorStatus>
+  <TroubleCodes>
+    <AdditionalInformation>
+      <PIDResults>
+        <PIDResult>
+          <Response>
+            <PID pt="1" uid="21" />
+            <Time>5251002137793359985</Time>
+            <ValueMetric>0</ValueMetric>
+          </Response>
+        </PIDResult>
+        <PIDResult>
+          <Response>
+            <PID pt="1" uid="4D" />
+            <Time>5251002137794257399</Time>
+            <ValueMetric>0</ValueMetric>
+          </Response>
+        </PIDResult>
+        <PIDResult>
+          <Response>
+            <PID pt="1" uid="30" />
+            <Time>5251002137795080520</Time>
+            <ValueMetric>255</ValueMetric>
+          </Response>
+        </PIDResult>
+        <PIDResult>
+          <Response>
+            <PID pt="1" uid="31" />
+            <Time>5251002137795972285</Time>
+            <ValueMetric>28404</ValueMetric>
+          </Response>
+        </PIDResult>
+        <PIDResult>
+          <Response>
+            <PID pt="1" uid="4E" />
+            <Time>5251002137796835667</Time>
+            <ValueMetric>35602</ValueMetric>
+          </Response>
+        </PIDResult>
+      </PIDResults>
+      <MonitorStatus>
+        <Statuses>
+          <MonitorStatusInfo>
+            <EcuId>7E2</EcuId>
+            <EcuName>SGCM-Start/GenCtrl</EcuName>
+            <MILOn>False</MILOn>
+            <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+            <Status>
+              <RawByte1>4</RawByte1>
+              <RawByte2>0</RawByte2>
+              <RawByte3>0</RawByte3>
+            </Status>
+          </MonitorStatusInfo>
+          <MonitorStatusInfo>
+            <EcuId>7E1</EcuId>
+            <EcuName>TCM-TransmisCtrl</EcuName>
+            <MILOn>False</MILOn>
+            <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+            <Status>
+              <RawByte1>4</RawByte1>
+              <RawByte2>0</RawByte2>
+              <RawByte3>0</RawByte3>
+            </Status>
+          </MonitorStatusInfo>
+          <MonitorStatusInfo>
+            <EcuId>7E0</EcuId>
+            <EcuName>ECM-EngineControl</EcuName>
+            <MILOn>False</MILOn>
+            <NumberOfTroubleCodes>0</NumberOfTroubleCodes>
+            <Status>
+              <RawByte1>7</RawByte1>
+              <RawByte2>229</RawByte2>
+              <RawByte3>0</RawByte3>
+            </Status>
+          </MonitorStatusInfo>
+        </Statuses>
+      </MonitorStatus>
+    </AdditionalInformation>
+  </TroubleCodes>
+  <Service05Results>
+    <AvailableSensors>
+      <Sensor>
+        <SensorNumber>1</SensorNumber>
+        <Description>Bank 1 - Sensor 1</Description>
+        <Available>True</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>2</SensorNumber>
+        <Description>Bank 1 - Sensor 2</Description>
+        <Available>True</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>3</SensorNumber>
+        <Description>Bank 1 - Sensor 3</Description>
+        <Available>False</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>4</SensorNumber>
+        <Description>Bank 1 - Sensor 4</Description>
+        <Available>False</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>5</SensorNumber>
+        <Description>Bank 2 - Sensor 1</Description>
+        <Available>False</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>6</SensorNumber>
+        <Description>Bank 2 - Sensor 2</Description>
+        <Available>False</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>7</SensorNumber>
+        <Description>Bank 2 - Sensor 3</Description>
+        <Available>False</Available>
+      </Sensor>
+      <Sensor>
+        <SensorNumber>8</SensorNumber>
+        <Description>Bank 2 - Sensor 4</Description>
+        <Available>False</Available>
+      </Sensor>
+    </AvailableSensors>
+    <TestResults />
+    <TestsComplete>True</TestsComplete>
+  </Service05Results>
+  <Service06Results>
+    <IsCAN>True</IsCAN>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>145</TID>
+      <UnitScalingId>141</UnitScalingId>
+      <RawValue>445</RawValue>
+      <RawMin>120</RawMin>
+      <RawMax>562</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>149</TID>
+      <UnitScalingId>144</UnitScalingId>
+      <RawValue>16</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>343</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>150</TID>
+      <UnitScalingId>144</UnitScalingId>
+      <RawValue>16</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>343</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>151</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>30</RawValue>
+      <RawMin>64356</RawMin>
+      <RawMax>849</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>152</TID>
+      <UnitScalingId>141</UnitScalingId>
+      <RawValue>14</RawValue>
+      <RawMin>4</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>1</OBDMID>
+      <TID>153</TID>
+      <UnitScalingId>141</UnitScalingId>
+      <RawValue>65522</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>65531</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>2</OBDMID>
+      <TID>145</TID>
+      <UnitScalingId>141</UnitScalingId>
+      <RawValue>5801</RawValue>
+      <RawMin>1920</RawMin>
+      <RawMax>8480</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>2</OBDMID>
+      <TID>146</TID>
+      <UnitScalingId>141</UnitScalingId>
+      <RawValue>65457</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>65470</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>2</OBDMID>
+      <TID>147</TID>
+      <UnitScalingId>16</UnitScalingId>
+      <RawValue>32</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>292</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>33</OBDMID>
+      <TID>175</TID>
+      <UnitScalingId>4</UnitScalingId>
+      <RawValue>2766</RawValue>
+      <RawMin>1000</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>49</OBDMID>
+      <TID>189</TID>
+      <UnitScalingId>23</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>0</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>49</OBDMID>
+      <TID>190</TID>
+      <UnitScalingId>23</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>0</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>49</OBDMID>
+      <TID>192</TID>
+      <UnitScalingId>23</UnitScalingId>
+      <RawValue>660</RawValue>
+      <RawMin>304</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>53</OBDMID>
+      <TID>129</TID>
+      <UnitScalingId>53</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>5</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>53</OBDMID>
+      <TID>133</TID>
+      <UnitScalingId>53</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>949</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>201</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>902</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>202</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>3718</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>203</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>2156</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>205</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>2156</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>206</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>2838</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>207</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>3014</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>208</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>1606</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>209</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>2156</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>212</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>4048</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>213</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>3718</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>215</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>61</OBDMID>
+      <TID>225</TID>
+      <UnitScalingId>253</UnitScalingId>
+      <RawValue>3278</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>32767</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>133</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>29</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>134</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>29</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>135</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>29</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>136</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>29</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>141</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>54</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>142</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>54</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>143</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>54</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>144</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>54</RawValue>
+      <RawMin>32768</RawMin>
+      <RawMax>1000</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>149</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>999</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>129</OBDMID>
+      <TID>150</TID>
+      <UnitScalingId>132</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>999</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>161</OBDMID>
+      <TID>11</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>161</OBDMID>
+      <TID>12</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>162</OBDMID>
+      <TID>11</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>162</OBDMID>
+      <TID>12</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>163</OBDMID>
+      <TID>11</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>163</OBDMID>
+      <TID>12</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>164</OBDMID>
+      <TID>11</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>164</OBDMID>
+      <TID>12</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>165</OBDMID>
+      <TID>11</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+    <TestResult>
+      <EcuId>7E0</EcuId>
+      <OBDMID>165</OBDMID>
+      <TID>12</TID>
+      <UnitScalingId>36</UnitScalingId>
+      <RawValue>0</RawValue>
+      <RawMin>0</RawMin>
+      <RawMax>65535</RawMax>
+      <TestsComplete>True</TestsComplete>
+    </TestResult>
+  </Service06Results>
+  <Service09Results>
+    <VehicleInformation>
+      <VIN>2T3C1RFV3SC360624</VIN>
+      <CalibrationIds>
+        <Item>
+          <EcuId>7E2</EcuId>
+          <ECU>SGCM-Start/GenCtrl</ECU>
+          <Value>892634221000</Value>
+        </Item>
+        <Item>
+          <EcuId>7E1</EcuId>
+          <ECU>TCM-TransmisCtrl</ECU>
+          <Value>896654276000</Value>
+        </Item>
+        <Item>
+          <EcuId>7E0</EcuId>
+          <ECU>ECM-EngineControl</ECU>
+          <Value>896634AD7000</Value>
+        </Item>
+      </CalibrationIds>
+      <CalibrationVerificationNumbers>
+        <Item>
+          <EcuId>7E0</EcuId>
+          <ECU>ECM-EngineControl</ECU>
+          <Value>03DAE184</Value>
+        </Item>
+        <Item>
+          <EcuId>7E2</EcuId>
+          <ECU>SGCM-Start/GenCtrl</ECU>
+          <Value>DD34FCFA</Value>
+        </Item>
+        <Item>
+          <EcuId>7E1</EcuId>
+          <ECU>TCM-TransmisCtrl</ECU>
+          <Value>02F434CC</Value>
+        </Item>
+      </CalibrationVerificationNumbers>
+    </VehicleInformation>
+    <TrackingCounters>
+      <TrackingCounter>
+        <EcuId>7E1</EcuId>
+        <EcuName>TCM-TransmisCtrl</EcuName>
+        <TrackingCounter>0</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E1</EcuId>
+        <EcuName>TCM-TransmisCtrl</EcuName>
+        <TrackingCounter>1</TrackingCounter>
+        <Value>1897</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>0</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>1</TrackingCounter>
+        <Value>1962</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>2</TrackingCounter>
+        <Value>934</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>3</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>6</TrackingCounter>
+        <Value>888</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>7</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>10</TrackingCounter>
+        <Value>860</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>11</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>14</TrackingCounter>
+        <Value>119</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>15</TrackingCounter>
+        <Value>235</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>16</TrackingCounter>
+        <Value>1072</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>17</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>20</TrackingCounter>
+        <Value>809</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+      <TrackingCounter>
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <TrackingCounter>21</TrackingCounter>
+        <Value>610</Value>
+        <IsCompressionEngine>False</IsCompressionEngine>
+      </TrackingCounter>
+    </TrackingCounters>
+    <InfoTypeResults>
+      <Response id="19">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>0</ValueMetric>
+            <ValueDescription>STYXT02.5P3H</ValueDescription>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="20">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>8</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="22">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>83</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>1962</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>83</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>1962</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>58925</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>2145995</ValueMetric>
+          </Value>
+          <Value id="6">
+            <ValueMetric>21050</ValueMetric>
+          </Value>
+          <Value id="7">
+            <ValueMetric>511276</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="23">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>457.5</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>29078.8</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>53.11</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>2987.8</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="24">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>5847</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>5197</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>114.9</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>7606.6</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="25">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>62132</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>2226480</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>24036</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>585545</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>24936</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>734050</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="29">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="6">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="7">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="30">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="31">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="6">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="7">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="33">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="6">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="7">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="8">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="9">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="34">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>3037</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>74613</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="35">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="4">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="5">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="6">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="7">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="8">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="9">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="10">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="11">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="36">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>5272</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>142239</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="37">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="38">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="39">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="40">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+      <Response id="41">
+        <EcuId>7E0</EcuId>
+        <EcuName>ECM-EngineControl</EcuName>
+        <Values>
+          <Value id="0">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="1">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="2">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+          <Value id="3">
+            <ValueMetric>4294967295</ValueMetric>
+          </Value>
+        </Values>
+      </Response>
+    </InfoTypeResults>
+  </Service09Results>
+  <PIDResults>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="03" />
+        <Time>5251002137835162865</Time>
+        <ValueMetric>2</ValueMetric>
+        <ValueDescription>Closed-loop, using oxygen sensor feedback for fuel control</ValueDescription>
+      </Response>
+      <Response>
+        <PID pt="1" uid="03.1" />
+        <Time>5251002137835162865</Time>
+        <ValueMetric>0</ValueMetric>
+        <ValueDescription>Unknown</ValueDescription>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="04" />
+        <Time>5251002137836112496</Time>
+        <ValueMetric>17.6470588235294</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="05" />
+        <Time>5251002137836936613</Time>
+        <ValueMetric>59</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="06" />
+        <Time>5251002137837827555</Time>
+        <ValueMetric>-1.5625</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="07" />
+        <Time>5251002137838571506</Time>
+        <ValueMetric>2.34375</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="0C" />
+        <Time>5251002137839377249</Time>
+        <ValueMetric>739</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="0D" />
+        <Time>5251002137840286327</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="0E" />
+        <Time>5251002137841200261</Time>
+        <ValueMetric>2.5</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="0F" />
+        <Time>5251002137842066963</Time>
+        <ValueMetric>20</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="10" />
+        <Time>5251002137843011467</Time>
+        <ValueMetric>2.84</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="11" />
+        <Time>5251002137843815386</Time>
+        <ValueMetric>15.6862745098039</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="13" />
+        <Time>5251002137844681529</Time>
+        <ValueMetric>3</ValueMetric>
+        <ValueDescription>Bank 1: Sensor 1, Sensor 2, Bank 2: None</ValueDescription>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="1C" />
+        <Time>5251002137845565016</Time>
+        <ValueMetric>1</ValueMetric>
+        <ValueDescription>OBD II (California ARB)</ValueDescription>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="1F" />
+        <Time>5251002137846317325</Time>
+        <ValueMetric>1350</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="21" />
+        <Time>5251002137847176528</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="2E" />
+        <Time>5251002137848084037</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="2F" />
+        <Time>5251002137848826340</Time>
+        <ValueMetric>84.7058823529412</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="30" />
+        <Time>5251002137849687903</Time>
+        <ValueMetric>255</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="31" />
+        <Time>5251002137850117736</Time>
+        <ValueMetric>28404</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="33" />
+        <Time>5251002137851017188</Time>
+        <ValueMetric>101</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="34" />
+        <Time>5251002137851853086</Time>
+        <ValueMetric>1.0090925</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="34.1" />
+        <Time>5251002137851853086</Time>
+        <ValueMetric>0.01953125</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="35" />
+        <Time>5251002137852598061</Time>
+        <ValueMetric>0.992348</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="35.1" />
+        <Time>5251002137852598061</Time>
+        <ValueMetric>-0.18359375</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="3C" />
+        <Time>5251002137853387891</Time>
+        <ValueMetric>415.1</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="3E" />
+        <Time>5251002137854309448</Time>
+        <ValueMetric>295.6</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="42" />
+        <Time>5251002137855252451</Time>
+        <ValueMetric>13.515</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="43" />
+        <Time>5251002137856118878</Time>
+        <ValueMetric>15.6862745098039</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="44" />
+        <Time>5251002137856981544</Time>
+        <ValueMetric>1.0000035</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="45" />
+        <Time>5251002137857831724</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="46" />
+        <Time>5251002137858725417</Time>
+        <ValueMetric>20</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="47" />
+        <Time>5251002137859590731</Time>
+        <ValueMetric>47.4509803921569</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="49" />
+        <Time>5251002137860436940</Time>
+        <ValueMetric>15.6862745098039</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="4A" />
+        <Time>5251002137861346058</Time>
+        <ValueMetric>31.7647058823529</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="4C" />
+        <Time>5251002137862235173</Time>
+        <ValueMetric>15.6862745098039</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="4D" />
+        <Time>5251002137863077863</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="4E" />
+        <Time>5251002137863960868</Time>
+        <ValueMetric>35602</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="51" />
+        <Time>5251002137864852284</Time>
+        <ValueMetric>1</ValueMetric>
+        <ValueDescription>Gasoline/petrol</ValueDescription>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="53" />
+        <Time>5251002137865788936</Time>
+        <ValueMetric>101615</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="55" />
+        <Time>5251002137866691083</Time>
+        <ValueMetric>-1.5625</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="56" />
+        <Time>5251002137867649150</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="5C" />
+        <Time>5251002137868635103</Time>
+        <ValueMetric>53</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="62" />
+        <Time>5251002137869387804</Time>
+        <ValueMetric>7</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="63" />
+        <Time>5251002137870356415</Time>
+        <ValueMetric>288</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="65" />
+        <Time>5251002137871277409</Time>
+        <ValueMetric>2</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="65.2" />
+        <Time>5251002137871277409</Time>
+        <ValueMetric>0</ValueMetric>
+        <ValueDescription>Auto Trans in Park/Neutral</ValueDescription>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="69" />
+        <Time>5251002137872111244</Time>
+        <ValueMetric>1</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="69.1" />
+        <Time>5251002137872111244</Time>
+        <ValueMetric>0</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="6D" />
+        <Time>5251002137872942520</Time>
+        <ValueMetric>27</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="6D.1" />
+        <Time>5251002137872942520</Time>
+        <ValueMetric>14480</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="6D.2" />
+        <Time>5251002137872942520</Time>
+        <ValueMetric>24470</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="6D.4" />
+        <Time>5251002137872942520</Time>
+        <ValueMetric>300</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="6D.5" />
+        <Time>5251002137872942520</Time>
+        <ValueMetric>280</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="87" />
+        <Time>5251002137873732637</Time>
+        <ValueMetric>1</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="87.1" />
+        <Time>5251002137873732637</Time>
+        <ValueMetric>30.1875</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="8E" />
+        <Time>5251002137874522232</Time>
+        <ValueMetric>6</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="9D" />
+        <Time>5251002137875307282</Time>
+        <ValueMetric>0.2</ValueMetric>
+      </Response>
+      <Response>
+        <PID pt="1" uid="9D.1" />
+        <Time>5251002137875307282</Time>
+        <ValueMetric>0.2</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="9E" />
+        <Time>5251002137876082508</Time>
+        <ValueMetric>3.0000024</ValueMetric>
+      </Response>
+    </PIDResult>
+    <PIDResult>
+      <Response>
+        <PID pt="1" uid="A6" />
+        <Time>5251002137876467541</Time>
+        <ValueMetric>28938.9</ValueMetric>
+      </Response>
+    </PIDResult>
+  </PIDResults>
+</doc>
